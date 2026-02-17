@@ -1,60 +1,80 @@
-# Hi there, I'm Mehdi (Inky) 👋
+# 🌑 Hi, I'm Mehdi (inkitten)
 
-I'm a passionate programmer who codes mostly out of curiosity and genuine interest.  
-I enjoy working on different things — from building websites and games to recently exploring cybersecurity and ethical hacking.
+*A curious developer walking the long road between code and mastery.*
 
----
-
-## 🧑‍💻 About Me
-
-- 🎮 Interested in **Game Development**, **Web Development**, and **Security**
-- 🐍 Currently learning **Python**
-- 🕹️ Making small games with **Lua** and the **LÖVE** framework
-- 🐧 Linux & Bash scripting enthusiast
-- 📈 Junior–Mid developer — I can get things done and I’m constantly improving
+I build, break, explore, and rebuild — because understanding systems deeply matters more than just using them.
 
 ---
 
-## 🛠️ Languages & Tools
+## 🧭 About Me
 
-### Languages
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+* 🗡 Interested in **Game Development**, **Cybersecurity**, **Linux**, and **Web**
+* 🌘 Junior developer — steadily walking toward Mid
+* 🧠 Strong in **JavaScript**
+* 🐍 Learning deeper **Python**
+* 🐚 Growing into **Bash scripting**
+* 🎮 Preparing to learn **Lua**
+* ⚛️ Planning to explore **React**
+* λ Curious about **Haskell**
+* 🐧 Daily driving **Manjaro** & **Void Linux**
 
-### Tools & Platforms
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Love2D](https://img.shields.io/badge/LÖVE-EA316E?style=for-the-badge&logo=lua&logoColor=white)
+I enjoy:
 
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=inkitten&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=inkitten&layout=compact&theme=tokyonight)
+* 🧪 Experimenting
+* 🏗 Building complete projects
+* 🔐 Breaking things to understand them
+* 🎨 Designing systems
+* ⚙️ Diving into system-level details
 
 ---
 
-## 🎯 Current Focus
+## ⚔️ Languages
 
-- Learning **Python**
-- Building games with **Lua + LÖVE**
-- Exploring **cybersecurity & ethical hacking**
-- Understanding systems at a deeper level
-
----
-
-## 📫 Contact
-
-- 📧 Email: **Inkitten@proton.me**
+![HTML5](https://img.shields.io/badge/HTML5-1f1f1f?style=for-the-badge\&logo=html5\&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1f1f1f?style=for-the-badge\&logo=css3\&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-1f1f1f?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-1f1f1f?style=for-the-badge\&logo=python\&logoColor=3776AB)
+![Bash](https://img.shields.io/badge/Bash-1f1f1f?style=for-the-badge\&logo=gnu-bash\&logoColor=4EAA25)
+![Lua](https://img.shields.io/badge/Lua-1f1f1f?style=for-the-badge\&logo=lua\&logoColor=2C2D72)
+![React](https://img.shields.io/badge/React-1f1f1f?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Haskell](https://img.shields.io/badge/Haskell-1f1f1f?style=for-the-badge\&logo=haskell\&logoColor=5D4F85)
 
 ---
 
-## ✨ Philosophy
+## 🛠 Tools of the Journey
 
-> I code because I’m curious — and curiosity always leads to learning.
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge\&logo=linux\&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge\&logo=git\&logoColor=F05032)
+![Neovim](https://img.shields.io/badge/Neovim-111111?style=for-the-badge\&logo=neovim\&logoColor=57A143)
+![VS Code](https://img.shields.io/badge/VSCode-111111?style=for-the-badge\&logo=visualstudiocode\&logoColor=007ACC)
+
+---
+
+## 📜 Journey Statistics
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=inkitten&theme=github_dark)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=inkitten&theme=github_dark)
+
+---
+
+## 🎯 Current Quest (2026)
+
+* ⚔️ Strengthening Python
+* 🐚 Mastering Bash properly
+* 🔐 Going deeper into cybersecurity
+* 🎮 Entering game development
+* 💼 Seeking my first serious developer role
+
+---
+
+## 📫 Send a Raven
+
+📧 **[inkitten@proton.me](mailto:inkitten@proton.me)**
+
+---
+
+## 🌌 Philosophy
+
+> “Even the smallest developer can change the course of the future — if they dare to understand the system.”
+---
